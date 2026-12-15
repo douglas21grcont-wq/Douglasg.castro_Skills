@@ -88,6 +88,13 @@ curl -fsSL https://raw.githubusercontent.com/douglas21grcont-wq/Douglasg.castro_
 
 ---
 
+## 📘 Guias
+
+### economia-de-token
+**O que é:** os três hábitos que fazem o Claude Code gastar menos token na minha máquina: Graphify (mapa do código), handoff curto com histórico separado e varredura pesada em subagente com modelo mais barato. Com os números medidos e o passo a passo de cada um.
+
+**Ler:** [guias/economia-de-token.md](guias/economia-de-token.md)
+
 ---
 
 ## 📋 Estrutura do repositório
