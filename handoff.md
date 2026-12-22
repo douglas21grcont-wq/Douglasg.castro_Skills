@@ -101,3 +101,9 @@ Qualquer dúvida, volte ao artifact "Acionamento Prático" (`referencias/acionam
 - Regra mantida: repositório do usuário **privado e no disco local**, nunca em OneDrive/Drive.
 - Pendente: push do README, `INSTALAR.md`, `SKILL.md`, `instalar.ps1`, `instalar.sh`; rodar o instalador
   numa máquina limpa antes do post sair.
+
+---
+
+## Atualização 2026-12-14: guia `economia-de-token`
+
+- `guias/economia-de-token.md` (Graphify, handoff curto com histórico, varredura em subagente) e seção "Guias" no README, commit `21cc075`, push feito.
