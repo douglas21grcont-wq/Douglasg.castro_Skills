@@ -99,8 +99,8 @@ Qualquer dúvida, volte ao artifact "Acionamento Prático" (`referencias/acionam
   `$ErrorActionPreference = 'Stop'`; as chamadas ao git/gh do `instalar.ps1` passam por funções `G`/`H`.
   Parâmetro `$Repo` sem tipo, senão `[string]` transforma `$null` em `''` e nunca pergunta.
 - Regra mantida: repositório do usuário **privado e no disco local**, nunca em OneDrive/Drive.
-- Pendente: push do README, `INSTALAR.md`, `SKILL.md`, `instalar.ps1`, `instalar.sh`; rodar o instalador
-  numa máquina limpa antes do post sair.
+- Push feito em 2026-10-17 (`cb44a17`, `0031ce8`). Pendente: rodar o instalador numa máquina limpa antes
+  do post sair.
 
 ---
 
