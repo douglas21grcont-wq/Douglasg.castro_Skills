@@ -20,7 +20,6 @@ Cada skill resolve um problema recorrente. Todas 100% em português, com licenç
 **Instalar:** [skills/spec-driven/INSTALAR.md](skills/spec-driven/INSTALAR.md)
 
 **Material de referência:**
-- [Spec concreta (exemplo real)](skills/spec-driven/referencias/spec-mobile-test.html) — responsividade mobile
 - [Fluxo visual (Spec → Plano → Executa → Audita)](skills/spec-driven/referencias/fluxo-spec-driven.html)
 - [Acionamento prático (passo a passo do dia a dia)](skills/spec-driven/referencias/acionamento-spec-driven.html)
 
@@ -53,7 +52,7 @@ curl -fsSL https://raw.githubusercontent.com/douglas21grcont-wq/Douglasg.castro_
 **Instalar:** [skills/claude-entre-computadores/INSTALAR.md](skills/claude-entre-computadores/INSTALAR.md)
 
 ### handoff-projeto
-**O que faz:** Cria e mantém um `handoff.md` na raiz do projeto, o estado vivo dele, para a próxima sessão (ou a próxima máquina) retomar sem se perder.
+**O que faz:** Mantém um `handoff.md` curto na raiz do projeto, que funciona como índice (onde paramos, cuidados e um link por assunto), e um arquivo por assunto em `docs/`. A próxima sessão (ou a próxima máquina) retoma abrindo só o que o pedido precisa. Traz o passo a passo para converter o formato antigo, de arquivo único, e dois scripts de conferência.
 
 **Instalar:** [skills/handoff-projeto/INSTALAR.md](skills/handoff-projeto/INSTALAR.md)
 
@@ -106,7 +105,6 @@ Douglasg.castro_Skills/
 │   │   ├── SKILL.md
 │   │   ├── INSTALAR.md
 │   │   └── referencias/
-│   │       ├── spec-mobile-test.html (exemplo real)
 │   │       ├── fluxo-spec-driven.html (visual)
 │   │       └── acionamento-spec-driven.html (passo a passo)
 │   ├── auditoria-seguranca/
@@ -121,7 +119,9 @@ Douglasg.castro_Skills/
 │   └── handoff-projeto/
 │       ├── SKILL.md
 │       ├── INSTALAR.md
-│       └── template.md
+│       ├── template.md
+│       ├── conferir_indice.py
+│       └── conferir_remocao.py
 ├── agents/
 │   ├── spec-executor.md (orquestrador)
 │   └── auditor-seguranca.md (varredura de segurança)

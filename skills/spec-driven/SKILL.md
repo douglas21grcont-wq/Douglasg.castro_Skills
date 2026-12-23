@@ -82,11 +82,11 @@ Abre o código, testa em device/ambiente real. Se OK → commit. Se não → ref
 
 Não tem histórico? Sem problema — Spec é clara o suficiente.
 
-Próxima iteração? `handoff.md` captura o que aprendeu:
+Próxima iteração? O `handoff.md` aponta o arquivo do assunto, que guarda o que aprendeu:
 - "Overflow-x: auto funciona melhor que card conversion"
 - "Verificar gráficos complexos antes (requerem validação visual)"
 
-Agente lê `handoff.md` antes de começar (se existir).
+Agente lê o `handoff.md` e o arquivo do assunto que ele apontar antes de começar (se existir).
 
 ## Fluxo completo
 

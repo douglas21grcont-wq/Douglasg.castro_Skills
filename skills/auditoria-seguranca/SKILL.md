@@ -21,7 +21,7 @@ auditoria como parte do checklist, sem esperar o pedido explícito.
 
 1. O repositório é seu (ou de um cliente que você gerencia)? Se não for, **parar** — não é escopo.
 2. Já existe `AUDITORIA-SEGURANCA.md` na raiz? Ler antes, para medir o que mudou e não repetir.
-3. Existe `handoff.md` ou documento equivalente? Ler para entender a stack antes de auditar.
+3. Existe `handoff.md` ou documento equivalente? Ler o `handoff.md` e o arquivo do assunto que ele apontar, para entender a stack antes de auditar.
 4. Rodar ferramenta pronta (gitleaks/semgrep/npm audit) antes de caçar à mão o que elas já pegam.
 
 ## Checklist completo

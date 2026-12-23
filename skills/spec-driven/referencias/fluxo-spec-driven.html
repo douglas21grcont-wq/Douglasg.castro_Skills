@@ -88,9 +88,9 @@
 
     <div class="phase">
       <h2><div class="phase-number">1</div> Spec (Você)</h2>
-      <p style="font-size: 13px; margin-bottom: 12px;">Você documenta o que precisa ser feito. Exemplo real do Portal DG:</p>
+      <p style="font-size: 13px; margin-bottom: 12px;">Você documenta o que precisa ser feito. Exemplo em um sistema de gestão:</p>
       <div class="spec-highlight">
-        <strong>Problema:</strong> Telas de Acompanhamento de Projetos quebram em mobile (≤768px)<br>
+        <strong>Problema:</strong> Telas de Gestão de Tarefas quebram em mobile (≤768px)<br>
         <strong>Objetivo:</strong> 100% responsividade em viewport mobile<br>
         <strong>Regras:</strong> Design system azul/claro, botões ≥44px, tabelas com scroll interno<br>
         <strong>Critérios:</strong> 8 checklist items (veja artifact da Spec)
@@ -118,7 +118,7 @@
     <div class="phase">
       <h2><div class="phase-number">3</div> Executa (Sonnet 5)</h2>
       <p style="font-size: 13px; margin-bottom: 12px;"><span class="badge badge-sonnet">Sonnet 5</span> aplica cada etapa. Exemplo (Etapa 3):</p>
-      <div class="code-block">/* Acompanhamento_de_projetos/index.php */
+      <div class="code-block">/* tarefas/index.php */
 @media (max-width: 768px) {
   .hub-main { padding: 28px 16px 72px; }
   .topbar { padding: 0 16px; gap: 10px; }
@@ -216,7 +216,7 @@
         <li>✓ <strong>Sem ping-pong:</strong> Agente sabe exatamente o que fazer antes de começar</li>
         <li>✓ <strong>Auditoria automática:</strong> Haikus validam contra Spec em paralelo</li>
         <li>✓ <strong>Rastreabilidade:</strong> Cada mudança é validada contra critérios escritos</li>
-        <li>✓ <strong>Portal DG:</strong> Especialmente útil para regras complexas (RBAC, deploy, responsividade)</li>
+        <li>✓ <strong>Projetos maiores:</strong> Especialmente útil para regras complexas (RBAC, deploy, responsividade)</li>
         <li>✓ <strong>Dois passos depois:</strong> Handoff captura lições aprendidas (não repetir erros)</li>
         <li>✓ <strong>Facilita código review:</strong> Basta comparar resultado com Spec</li>
       </ul>

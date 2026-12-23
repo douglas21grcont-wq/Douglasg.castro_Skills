@@ -38,14 +38,14 @@ busca ampla no código, e abra só os arquivos e linhas que o grafo indicar.
 
 ---
 
-## 2. Handoff curto + histórico separado
+## 2. Handoff como índice + histórico separado
 
-**O que é:** um arquivo `handoff.md` na raiz do projeto guarda o estado vivo (o que está feito, o que
-falta, o que não tentar de novo). O Claude lê esse arquivo no começo de cada sessão em vez de
-redescobrir o projeto. O que já foi concluído sai do handoff e vai para o `handoff_historico.md`, que
-o Claude só abre quando precisa.
+**O que é:** um arquivo `handoff.md` curto na raiz do projeto diz onde paramos, os cuidados e qual arquivo
+abrir para cada assunto. O Claude lê esse índice no começo de cada sessão e abre só o assunto do pedido,
+em vez de redescobrir o projeto. O que ficou velho vai para `docs/historico/`, que o Claude só abre
+quando precisa.
 
-**Meu número:** na fábrica de sites, o handoff tem **6,5 KB** e o histórico, **58,4 KB**. A cada sessão o
+**Meu número** (medido no formato anterior, com o histórico em um arquivo só): na fábrica de sites, o handoff tem **6,5 KB** e o histórico, **58,4 KB**. A cada sessão o
 Claude lê só os 6,5 KB, cerca de **10% de tudo o que já foi registrado**.
 
 **Passo a passo:**
@@ -53,8 +53,9 @@ Claude lê só os 6,5 KB, cerca de **10% de tudo o que já foi registrado**.
 1. Instale a skill [handoff-projeto](../skills/handoff-projeto/INSTALAR.md) deste repositório.
 2. No seu `CLAUDE.md`, acrescente: `Se existir ./handoff.md na raiz, leia antes de começar qualquer tarefa.`
 3. No fim de cada sessão, peça: "atualiza o handoff".
-4. **Limpeza:** quando o handoff passar de uns 15 KB, peça: "limpa o handoff: move o que já foi concluído
-   para o handoff_historico.md, sem apagar nada". O que está aberto fica; o que fechou vai para o histórico.
+4. **Limpeza:** o índice tem teto de 8 KB. Passou, peça "limpa o handoff": o detalhe vai para o arquivo do
+   assunto e o que já fechou vai para o histórico, sem apagar nada.
+5. Já tem um handoff de arquivo único? Peça "converte o handoff": o original é guardado inteiro antes.
 
 ---
 

@@ -58,7 +58,7 @@
     <div class="step">
       <div class="step-number">0</div>
       <h3>Cenário: Você identifica um problema</h3>
-      <p>Está testando o Portal DG no celular e vê que a tela de Acompanhamento de Projetos está quebrada (layout horizontal, botões sobrepostos).</p>
+      <p>Está testando o seu sistema no celular e vê que a tela de Gestão de Tarefas está quebrada (layout horizontal, botões sobrepostos).</p>
       <p>Você pensa: <em>"Preciso de uma Spec clara disso para delegar para o agente"</em></p>
     </div>
 
@@ -79,8 +79,8 @@
       <div class="input-box">
         <div class="input-label">Input esperado (você copia/cola):</div>
         <code style="font-size: 11px; display: block; white-space: pre-wrap;">---
-projeto: Portal DG
-módulo: Acompanhamento de Projetos
+projeto: Meu Sistema
+módulo: Gestão de Tarefas
 problema: Layout quebrado em mobile (≤768px)
 objetivo: 100% responsividade
 critérios: topbar sem overflow, tabelas scroll interno, botões ≥44px
@@ -90,8 +90,8 @@ critérios: topbar sem overflow, tabelas scroll interno, botões ≥44px
       <h4 style="font-size: 12px; font-weight: 700; margin-top: 12px; margin-bottom: 8px;">Modo B: Skill guia (Q&A)</h4>
       <p style="font-size: 12px; margin-bottom: 8px;">Skill faz perguntas:</p>
       <div class="timeline-flow">
-        <div class="flow-step">Qual é o projeto? (Portal DG)</div>
-        <div class="flow-step">Módulo afetado? (Acompanhamento de Projetos)</div>
+        <div class="flow-step">Qual é o projeto? (Meu Sistema)</div>
+        <div class="flow-step">Módulo afetado? (Gestão de Tarefas)</div>
         <div class="flow-step">Qual é o problema? (Layout quebra em mobile)</div>
         <div class="flow-step">Qual é a restrição? (Design system azul, sem mudança em PHP)</div>
         <div class="flow-step">Qual o breakpoint? (768px)</div>
@@ -105,7 +105,7 @@ critérios: topbar sem overflow, tabelas scroll interno, botões ≥44px
       <p>A skill gera um artifact com a Spec formatada (como o que fiz antes). Você revisa rápido.</p>
       <div class="output-box">
         <div class="output-label">Output (artifact):</div>
-        Spec: Responsividade Mobile — Portal DG<br>
+        Spec: Responsividade Mobile: Meu Sistema<br>
         • Problema: layout quebrado ≤768px<br>
         • Objetivo: 100% funcional mobile<br>
         • Critérios: 8 checklist items<br>
@@ -122,8 +122,8 @@ critérios: topbar sem overflow, tabelas scroll interno, botões ≥44px
       <p>Skill faz as verificações finais ("Spec está clara?") e dispara o agente <code>spec-executor</code>:</p>
       <div class="code-cmd">Agent.spawn(spec_executor, {
   spec_url: artifact_da_spec,
-  projeto: "Portal DG",
-  modulo: "Acompanhamento de Projetos"
+  projeto: "Meu Sistema",
+  modulo: "Gestão de Tarefas"
 })</div>
       <p style="font-size: 12px; margin-top: 12px; color: #64748b;">Neste ponto, o trabalho pesado SAI da sua sessão. Agente roda isolado.</p>
     </div>
@@ -171,10 +171,10 @@ critérios: topbar sem overflow, tabelas scroll interno, botões ≥44px
         <div class="output-label">Relatório Final (artifact):</div>
         <strong style="color: #059669;">✓ SPEC ATENDIDA</strong><br><br>
         <strong>Código gerado:</strong><br>
-        • Acompanhamento_de_projetos/index.php — @media 768px<br>
-        • Acompanhamento_de_projetos/projeto.php — topbar responsive<br>
-        • Acompanhamento_de_projetos/editar.php — inputs 100%<br>
-        • Acompanhamento_de_projetos/gantt.php — max-width<br><br>
+        • tarefas/index.php — @media 768px<br>
+        • tarefas/projeto.php — topbar responsive<br>
+        • tarefas/editar.php — inputs 100%<br>
+        • tarefas/gantt.php — max-width<br><br>
         <strong>Auditorias:</strong><br>
         ✓ Tokens CSS — PASS (0 hardcoded colors)<br>
         ✓ Responsividade — PASS (8/8 critérios)<br>
@@ -190,8 +190,8 @@ critérios: topbar sem overflow, tabelas scroll interno, botões ≥44px
       <div class="step-number">7</div>
       <h3><span class="actor actor-você">Você</span> Testa e aprova</h3>
       <p>Você abre o código gerado, testa em um dispositivo mobile real ou emulador:</p>
-      <div class="code-cmd">cd "C:\Users\User\OneDrive - Planning\VS CODE\Portal DG\Portal-DG---Frontend_2.0"
-# Testar localmente (PHP server, Hostinger staging, etc)
+      <div class="code-cmd">cd C:\projetos\meu-sistema
+# Testar localmente (servidor PHP, homologação etc.)
 # Comparar com Spec: "Topbar cabe? Tabelas scrollam? Botões têm 44px?"</div>
       <p style="font-size: 12px; margin-top: 12px;">Se tudo OK, você aprova. Se houver problema, volta com feedback específico e o agente refina.</p>
     </div>
@@ -200,7 +200,7 @@ critérios: topbar sem overflow, tabelas scroll interno, botões ≥44px
       <div class="step-number">8</div>
       <h3><span class="actor actor-você">Você</span> Faz o commit</h3>
       <p>VS Code → Source Control → Stage files → Commit com mensagem clara:</p>
-      <div class="code-cmd">feat: responsividade mobile — Acompanhamento de Projetos
+      <div class="code-cmd">feat: responsividade mobile — Gestão de Tarefas
 
 - Topbar responsivo em ≤768px
 - Tabelas com scroll horizontal
@@ -213,7 +213,7 @@ critérios: topbar sem overflow, tabelas scroll interno, botões ≥44px
     <div class="step">
       <div class="step-number">9</div>
       <h3><span class="actor actor-você">Você</span> Atualiza o handoff (próxima vez)</h3>
-      <p>Cria um handoff.md com o que aprendeu:</p>
+      <p>Guarda o que aprendeu no arquivo do assunto, apontado pelo handoff.md:</p>
       <div class="code-cmd">## Responsividade Mobile — Concluído 2026-09-04
 
 O que funcionou:
@@ -228,7 +228,7 @@ O que não fazer:
 Próxima vez:
 - Verificar responsive em gantt.php antes (é gráfico, complexo)
 - Testar com dados reais (100+ projetos)</div>
-      <p style="font-size: 12px; margin-top: 12px;">Handoff é lido automaticamente na próxima iteração.</p>
+      <p style="font-size: 12px; margin-top: 12px;">O índice (handoff.md) é lido na próxima iteração e leva ao arquivo do assunto.</p>
     </div>
 
     <div class="step" style="background: linear-gradient(135deg, #eff6ff, #f5f3ff);">
@@ -267,7 +267,7 @@ Próxima vez:
       </div>
 
       <div style="margin-top: 12px;">
-        <strong style="font-size: 12px; color: #0f172a;">P: Posso usar isso para outros projetos (Nilo, Profarm)?</strong><br>
+        <strong style="font-size: 12px; color: #0f172a;">P: Posso usar isso para outros projetos (um site, uma loja virtual)?</strong><br>
         <span style="font-size: 12px; color: #374151;">R: Sim! Spec funciona pra tudo. Mude só projeto/módulo/critérios na captura.</span>
       </div>
 

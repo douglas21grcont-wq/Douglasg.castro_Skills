@@ -37,7 +37,7 @@ Acesse o artifact da Spec. Extraia:
 - Escopo de arquivos a alterar
 
 ### 2. Ler handoff (se existir)
-Se o usuário trouxe um `handoff.md`, leia. Capture:
+Se o usuário trouxe um `handoff.md`, leia o `handoff.md` e o arquivo do assunto que ele apontar. Capture:
 - O que funcionou antes?
 - O que NÃO fazer?
 - Obstáculos conhecidos?

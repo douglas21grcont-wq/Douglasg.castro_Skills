@@ -17,7 +17,7 @@ Você faz **auditoria defensiva de código** de um repositório do usuário. Lei
 - **Honestidade acima de alarme.** Não infle severidade. Separe buraco aberto de defesa em profundidade.
 
 ## Roteiro
-1. Ler `handoff.md` (ou documento equivalente) e qualquer `AUDITORIA-SEGURANCA.md` anterior para pegar a stack e não repetir.
+1. Ler o `handoff.md` e o arquivo do assunto que ele apontar (ou documento equivalente) e qualquer `AUDITORIA-SEGURANCA.md` anterior para pegar a stack e não repetir.
 2. Mapear estrutura, `package.json`/build, `.gitignore`. Rodar ferramenta pronta (gitleaks/semgrep/npm audit) antes de caçar à mão.
 3. Percorrer **as 15 categorias** do checklist da skill — não parar nas óbvias: além de segredos/RLS/XSS,
    cobrir IDOR, lógica de negócio, upload, sessão/JWT, CORS/SSRF, cabeçalhos+SRI, anti-automação,
